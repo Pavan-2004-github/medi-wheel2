@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f0f9ff;
+  --color-brand-100: #e0f2fe;
+  --color-brand-500: #0ea5e9;
+  --color-brand-600: #0284c7;
+}
+
+@layer base {
+  body {
+    /* bg-slate-50 is now just bg-slate-50 if slate is included by default, which it is */
+    @apply bg-slate-50 text-slate-800 antialiased;
+  }
+}
